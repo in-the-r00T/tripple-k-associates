@@ -1,0 +1,29 @@
+
+TRIPLE K ASSOCIATES LIBRARY RECORDS
+
+1. Book ID: BK001
+   Title: Introduction to Computer Science
+   Author: John Smith
+   Category: Technology 
+   Year: 2022
+   Status: Available
+
+2. Book ID: BK002
+   Title: Principles of Public Administration
+   Author: James Anderson
+   Category: Administration
+   Year: 2021
+   Status: Borrowed
+
+3. Book ID: BK003
+   Title: Fundamentals of Business Management
+   Author: Peter Drucker
+   Category: Management
+   Year: 2020
+   Status: Available
+
+LIBRARY MANAGEMENT INFORMATION
+
+Each book should have a unique identification number.
+The library should record borrowed and returned books.
+The availability status should be updated whenever a book is borrowed or returned.
