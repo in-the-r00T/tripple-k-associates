@@ -1,0 +1,10 @@
+TRIPLE K ASSOCIATES LIBRARY
+===========================
+RECORD TYPE: BOOK
+---------------------------
+Title:   Things Fall Apart
+Author:  Chinua Achebe
+ISBN:    978-0385474542
+Status:  Available
+Copies:  3
+---------------------------
