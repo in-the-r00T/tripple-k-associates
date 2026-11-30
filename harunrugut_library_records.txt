@@ -71,8 +71,3 @@ TRIPLE K ASSOCIATES LIBRARY RECORDS
     Year: 2019
     Status: Available
 
-LIBRARY MANAGEMENT INFORMATION
-
-Each book should have a unique identification number.
-The library should record borrowed and returned books.
-The availability status should be updated whenever a book is borrowed or returned.
