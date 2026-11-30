@@ -1,7 +1,7 @@
 Book Record
 =====================
-Title: Things Fall Apart
-Author: Chinua Achebe
-ISBN: 978-0385474542
+Title: Notes from Underground
+Author: Fyodor Dostoevsky
+ISBN: 978-0486287195
 Status: Available
 Copies: 3
