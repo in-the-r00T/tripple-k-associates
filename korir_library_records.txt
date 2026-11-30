@@ -1,0 +1,15 @@
+TRIPLE K ASSOCIATES LIBRARY DESIGN
+==================================
+RECORD TYPES
+--------------
+LOAN
+---------------
+Member_id: 123456
+Book_Id: 654321
+Loan_Id: 456123
+Date_issued: 30th November 2026
+Due_date: 1st January 2026
+Date_returned:___
+Fine Amount: $20
+Issuer: SHALOM
+---------------
