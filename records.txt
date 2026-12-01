@@ -1,22 +1,27 @@
-#!usr/bin/env bash
-#records on Brians library
+# LIBRARY RECORDS
 
-LIBRARY RECORDS
+## 1. Books
 
-1. Books
-- Book ID, Title, Author, Available (Yes/No)
-  - BK01 | Clean Code | Robert C. Martin | Yes
-  - BK02 | The Pragmatic Programmer | Andrew Hunt & David Thomas | No
-  - BK03 | Crime and Punishment | Fyodor Dostoevsky | Yes
+| Book ID | Title | Author | Available (Yes/No) |
+| :--- | :--- | :--- | :--- |
+| BK01 | Clean Code | Robert C. Martin | Yes |
+| BK02 | The Pragmatic Programmer | Andrew Hunt & David Thomas | No |
+| BK03 | Crime and Punishment | Fyodor Dostoevsky | Yes |
 
-2. Members
-- Member ID, Name, Phone/Email
-  - M01 | Jane Doe | jane@example.com
+## 2. Members
 
-3. Borrowed Books
-- Member ID, Book ID, Borrow Date, Return Date, Returned (Yes/No)
-  - M01 | BK02 | 2026-11-10 | 2026-11-24 | No
+| Member ID | Name | Phone/Email |
+| :--- | :--- | :--- |
+| M01 | Jane Doe | jane@example.com |
 
-4. Fines
-- Member ID, Book ID, Amount, Paid (Yes/No)
-  - M01 | BK03 | 100 | No
+## 3. Borrowed Books
+
+| Member ID | Book ID | Borrow Date | Return Date | Returned (Yes/No) |
+| :--- | :--- | :--- | :--- | :--- |
+| M01 | BK02 | 2026-11-10 | 2026-11-24 | No |
+
+## 4. Fines
+
+| Member ID | Book ID | Amount | Paid (Yes/No) |
+| :--- | :--- | :--- | :--- |
+| M01 | BK03 | 100 | No |
