@@ -1,7 +1,159 @@
-Book Record
-=====================
-Title: Notes from Underground
-Author: Fyodor Dostoevsky
-ISBN: 978-0486287195
-Status: Available
-Copies: 3
+TRIPLE K ASSOCIATES - LIBRARY RECORDS
+Maintained by: Ambuso Dismas
+Last updated:  1 December 2026
+=====================================================
+
+This file describes the three entities the library tracks
+(BOOK, MEMBER, LOAN), the fields each one holds, and sample
+records for each.
+
+How the entities relate:
+  - A MEMBER can have many LOANs.
+  - A BOOK can appear in many LOANs over time.
+  - Each LOAN links exactly one MEMBER to one BOOK.
+
+  MEMBER (Member_ID) 1 ---- * LOAN * ---- 1 BOOK (Book_ID)
+
+
+=====================================================
+ENTITY 1: BOOK
+=====================================================
+A title held in the library. One record per title;
+Copies_Total counts the physical copies of it.
+
+Fields:
+  Book_ID          Unique ID, format BK-0000
+  Title            Full title of the book
+  Author           Author (and translator, if any)
+  ISBN             13-digit ISBN of the edition held
+  Genre            Subject or genre
+  Copies_Total     Physical copies owned
+  Copies_Available Copies on the shelf right now
+  Status           Available / All On Loan / Withdrawn
+
+Records:
+
+  Book_ID:          BK-0001
+  Title:            Notes from Underground
+  Author:           Fyodor Dostoevsky (tr. Constance Garnett)
+  ISBN:             978-0486287195
+  Genre:            Classic Fiction
+  Copies_Total:     3
+  Copies_Available: 2
+  Status:           Available
+  -------------------------------------------------
+  Book_ID:          BK-0002
+  Title:            Things Fall Apart
+  Author:           Chinua Achebe
+  ISBN:             978-0385474542
+  Genre:            African Literature
+  Copies_Total:     3
+  Copies_Available: 3
+  Status:           Available
+  -------------------------------------------------
+  Book_ID:          BK-0003
+  Title:            Fooled by Randomness
+  Author:           Nassim Nicholas Taleb
+  ISBN:             978-0812975215
+  Genre:            Finance / Probability
+  Copies_Total:     2
+  Copies_Available: 1
+  Status:           Available
+  -------------------------------------------------
+  Book_ID:          BK-0004
+  Title:            Beyond Good and Evil
+  Author:           Friedrich Nietzsche (tr. Walter Kaufmann)
+  ISBN:             978-0679724650
+  Genre:            Philosophy
+  Copies_Total:     1
+  Copies_Available: 0
+  Status:           All On Loan
+
+
+=====================================================
+ENTITY 2: MEMBER
+=====================================================
+A person allowed to borrow books.
+
+Fields:
+  Member_ID        Unique ID, format MB-0000
+  Full_Name        Member's full name
+  Role             Advocate / Paralegal / Intern / Staff
+  Email            Firm email address
+  Joined_On        Date the membership started
+  Status           Active / Suspended
+
+Records:
+
+  Member_ID:  MB-0001
+  Full_Name:  Ambuso Dismas
+  Role:       Advocate
+  Email:      ambuso@tripplek.example
+  Joined_On:  2026-11-01
+  Status:     Active
+  -------------------------------------------------
+  Member_ID:  MB-0002
+  Full_Name:  Grace Wanjiru
+  Role:       Paralegal
+  Email:      grace@tripplek.example
+  Joined_On:  2026-11-10
+  Status:     Active
+  -------------------------------------------------
+  Member_ID:  MB-0003
+  Full_Name:  Peter Mutua
+  Role:       Intern
+  Email:      peter@tripplek.example
+  Joined_On:  2026-11-20
+  Status:     Active
+
+
+=====================================================
+ENTITY 3: LOAN
+=====================================================
+One borrowing of one book by one member.
+
+Fields:
+  Loan_ID          Unique ID, format LN-0000
+  Book_ID          The book borrowed (links to BOOK)
+  Member_ID        Who borrowed it (links to MEMBER)
+  Issued_On        Date the book went out
+  Due_On           Date it must come back (14 days)
+  Returned_On      Date it came back, blank if still out
+  Status           On Loan / Returned / Overdue
+
+Records:
+
+  Loan_ID:      LN-0001
+  Book_ID:      BK-0001  (Notes from Underground)
+  Member_ID:    MB-0002  (Grace Wanjiru)
+  Issued_On:    2026-11-24
+  Due_On:       2026-12-08
+  Returned_On:  -
+  Status:       On Loan
+  -------------------------------------------------
+  Loan_ID:      LN-0002
+  Book_ID:      BK-0003  (Fooled by Randomness)
+  Member_ID:    MB-0001  (Ambuso Dismas)
+  Issued_On:    2026-11-15
+  Due_On:       2026-11-29
+  Returned_On:  -
+  Status:       Overdue
+  -------------------------------------------------
+  Loan_ID:      LN-0003
+  Book_ID:      BK-0004  (Beyond Good and Evil)
+  Member_ID:    MB-0003  (Peter Mutua)
+  Issued_On:    2026-11-28
+  Due_On:       2026-12-12
+  Returned_On:  -
+  Status:       On Loan
+  -------------------------------------------------
+  Loan_ID:      LN-0004
+  Book_ID:      BK-0002  (Things Fall Apart)
+  Member_ID:    MB-0002  (Grace Wanjiru)
+  Issued_On:    2026-11-03
+  Due_On:       2026-11-17
+  Returned_On:  2026-11-16
+  Status:       Returned
+
+=====================================================
+END OF RECORDS
