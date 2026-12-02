@@ -1,8 +1,16 @@
 # Records in the christmas is comming library records
 
+Entity Name:______
+
 Authors Name:______
 
+Publisher:________
+
+Publication Year:_______
+
 Book Genre:______
+
+Subject:_______
 
 Publication Volume:_______
 
@@ -11,4 +19,122 @@ Date of Publication:________
 Book Identification No:_________
 
 Status:________
+
+Language:_______
+
+
+Entity Name:______
+
+Authors Name:______
+
+Publisher:________
+
+Publication Year:_______
+
+Book Genre:______
+
+Subject:_______
+
+Publication Volume:_______
+
+Date of Publication:________
+
+Book Identification No:_________
+
+Status:________
+
+Language:_______
+
+
+Entity Name:______
+
+Authors Name:______
+
+Publisher:________
+
+Publication Year:_______
+
+Book Genre:______
+
+Subject:_______
+
+Publication Volume:_______
+
+Date of Publication:________
+
+Book Identification No:_________
+
+Status:________
+
+Language:_______
+
+
+Entity Name:______
+
+Authors Name:______
+
+Publisher:________
+
+Publication Year:_______
+
+Book Genre:______
+
+Subject:_______
+
+Publication Volume:_______
+
+Date of Publication:________
+
+Book Identification No:_________
+
+Status:________
+
+Language:_______
+
+
+Entity Name:______
+
+Authors Name:______
+
+Publisher:________
+
+Publication Year:_______
+
+Book Genre:______
+
+Subject:_______
+
+Publication Volume:_______
+
+Date of Publication:________
+
+Book Identification No:_________
+
+Status:________
+
+Language:_______
+
+
+Entity Name:______
+
+Authors Name:______
+
+Publisher:________
+
+Publication Year:_______
+
+Book Genre:______
+
+Subject:_______
+
+Publication Volume:_______
+
+Date of Publication:________
+
+Book Identification No:_________
+
+Status:________
+
+Language:_______
+
 
