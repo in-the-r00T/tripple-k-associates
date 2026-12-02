@@ -1,0 +1,138 @@
+ Tripple K Associates – Library System
+ Entity Documentation
+
+This document identifies the main entities required in the Tripple K Associates Library System, together with their identifiers, attributes and example records.
+
+1. Book
+
+Description: Represents books available in the law firm library.
+
+Identifier:
+book_id – Unique identification number assigned to each book.
+
+Attributes:
+-title – Name of the book.
+- author_id – Identifies the author of the book.
+- category_id – Identifies the book's category.
+- publication_year – Year the book was published.
+- availability_status – Indicates whether the book is available or borrowed.
+
+Example Record:
+
+- book_id - BK001 
+- title - Introduction to Constitutional Law 
+- author_id - AU001 
+- category_id - CAT001 
+- publication_year - 2020 
+- availability_status - Available 
+
+ 2. Author
+
+Description: Represents individuals who have written books stored in the library.
+
+Identifier:
+- author_id – Unique identification number assigned to each author.
+
+Attributes:
+- first_name – Author's first name.
+- last_name – Author's surname.
+- nationality – Author's country of origin.
+
+Example Record:
+
+- author_id  - AU001 
+- first_name - John 
+- last_name - Kamau 
+- nationality - Kenyan 
+
+3. Category
+
+Description: Represents the different classifications used to organise library books.
+
+Identifier:
+- category_id – Unique identification number assigned to each category.
+
+Attributes:
+- category_name – Name of the category.
+- description – Brief explanation of the category.
+
+Example Record:
+
+- category_id - CAT001 
+- category_name  Constitutional Law 
+ description  Books covering constitutional principles, rights and governance. 
+
+4. Member
+
+Description: Represents individuals authorised to access and borrow books from the library.
+
+Identifier:
+- member_id – Unique identification number assigned to each member.
+
+Attributes:
+- first_name – Member's first name.
+- last_name – Member's surname.
+- email – Member's email address.
+- phone_number – Member's contact number.
+- membership_date – Date the member registered.
+
+Example Record:
+ 
+- member_id -  MEM001 
+- first_name - Peter 
+- last_name - Mwangi 
+- email - peter.mwangi@example.com 
+- phone_number - 0712345678 
+- membership_date - 2026-01-15 
+
+ 5. Loan
+
+Description: Represents transactions involving books borrowed by library members.
+
+Identifier:
+- loan_id – Unique identification number assigned to each loan transaction.
+
+Attributes:
+- book_id – Identifies the borrowed book.
+- member_id – Identifies the member who borrowed the book.
+- loan_date – Date the book was borrowed.
+- due_date – Date the book should be returned.
+- return_date – Actual date the book was returned.
+- loan_status – Indicates whether the book is borrowed, returned or overdue.
+
+Example Record:
+
+- loan_id  - LN001 
+- book_id - BK001 
+- member_id - MEM001 
+- loan_date - 2026-02-01 
+- due_date - 2026-02-14 
+- return_date - 2026-02-12 
+- loan_status - Returned 
+
+ 6. Librarian
+
+Description: Represents staff members responsible for managing library operations.
+
+Identifier:
+- librarian_id – Unique identification number assigned to each librarian.
+
+Attributes:
+- first_name – Librarian's first name.
+- last_name – Librarian's surname.
+- email – Librarian's email address.
+- phone_number – Librarian's contact number.
+
+Example Record:
+
+- librarian_id  - LIB001 
+- first_name - Mary 
+- last_name - Wanjiku 
+- email - mary.wanjiku@example.com 
+- phone_number - 0723456789 
+
+
+
+Conclusion
+
+These entities, identifiers, attributes and example records provide a foundation for designing the Tripple K Associates Library System. They demonstrate how information can be organised and stored to support book management, member registration, borrowing and returning books.
