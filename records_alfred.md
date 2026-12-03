@@ -1,23 +1,36 @@
 # Law Firm Library System: Entities and Sample Records
 
 **Name:** Alfred Arusei  
-**Task:** Issue #35 — List Entities and Sample Records
+**Task:** Issue #35 - List Entities and Sample Records
 
 ---
 
 ## 1. Book
 
-**Fields:** Title, Author, ISBN, Practice Area, Status
+**Fields:** Title, Author, ISBN, Practice Area, Format
 
-| Title | Author | ISBN | Practice Area | Status |
+| Title | Author | ISBN | Practice Area | Format |
 | :--- | :--- | :--- | :--- | :--- |
-| Laws of Kenya: Companies Act | Kenya Law | 978-9966-821-04-1 | Corporate Law | Available |
-| Chitty on Contracts | Hugh Beale | 978-0-414-09074-3 | Litigation | On Loan |
-| Conveyancing Practice in Kenya | Tom Ojienda | 978-9966-7448-2-9 | Real Estate | Reference Only |
+| Laws of Kenya: Companies Act | Kenya Law | 978-9966-821-04-1 | Corporate Law | Both |
+| Chitty on Contracts | Hugh Beale | 978-0-414-09074-3 | Litigation | Physical |
+| Conveyancing Practice in Kenya | Tom Ojienda | 978-9966-7448-2-9 | Real Estate | Physical |
 
 ---
 
-## 2. Digital File
+## 2. BookItem
+
+**Fields:** Item Code, Book Title, Shelf Location, Status
+
+| Item Code | Book Title | Shelf Location | Status |
+| :--- | :--- | :--- | :--- |
+| COPY-001 | Laws of Kenya: Companies Act | Shelf A-1 | On Loan |
+| COPY-002 | Laws of Kenya: Companies Act | Shelf A-1 | Available |
+| COPY-003 | Chitty on Contracts | Shelf B-4 | On Loan |
+| COPY-004 | Conveyancing Practice in Kenya | Shelf C-2 | Reference Only |
+
+---
+
+## 3. Digital File
 
 **Fields:** File Name, File Type, Practice Area, Uploaded By, Access Level
 
@@ -29,7 +42,7 @@
 
 ---
 
-## 3. Member
+## 4. Member
 
 **Fields:** Full Name, Role, Practice Area, Email, Phone
 
@@ -41,19 +54,19 @@
 
 ---
 
-## 4. Loan
+## 5. Loan
 
-**Fields:** Member Name, Book Title, Borrow Date, Due Date, Status
+**Fields:** Member Name, Item Code, Book Title, Borrow Date, Due Date, Status
 
-| Member Name | Book Title | Borrow Date | Due Date | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| Kevin Mutua | Chitty on Contracts | 2026-11-18 | 2026-11-25 | Overdue |
-| Faith Wanjiku | Laws of Kenya: Companies Act | 2026-11-26 | 2026-12-03 | Active |
-| Amina Hassan | Laws of Kenya: Companies Act | 2026-11-05 | 2026-11-12 | Returned |
+| Member Name | Item Code | Book Title | Borrow Date | Due Date | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Kevin Mutua | COPY-003 | Chitty on Contracts | 2026-11-18 | 2026-11-25 | Overdue |
+| Faith Wanjiku | COPY-001 | Laws of Kenya: Companies Act | 2026-11-26 | 2026-12-03 | Active |
+| Amina Hassan | COPY-002 | Laws of Kenya: Companies Act | 2026-11-05 | 2026-11-12 | Returned |
 
 ---
 
-## 5. Reservation
+## 6. Reservation
 
 **Fields:** Member Name, Book Title, Request Date, Status
 
@@ -65,7 +78,7 @@
 
 ---
 
-## 6. Fine
+## 7. Fine
 
 **Fields:** Member Name, Book Title, Reason, Amount (KES), Status
 
@@ -77,7 +90,19 @@
 
 ---
 
-## 7. Case Reference
+## 8. Download
+
+**Fields:** Member Name, Resource Title, Resource Type, Download Date
+
+| Member Name | Resource Title | Resource Type | Download Date |
+| :--- | :--- | :--- | :--- |
+| Faith Wanjiku | Laws of Kenya: Companies Act | Digital Book | 2026-11-20 |
+| Kevin Mutua | Civil Procedure Rules 2024 | Digital File | 2026-11-22 |
+| Amina Hassan | M&A Checklist Template | Digital File | 2026-11-27 |
+
+---
+
+## 9. Case Reference
 
 **Fields:** Case Name, Practice Area, Lead Attorney, Related Resource
 
@@ -89,14 +114,11 @@
 
 ---
 
-## Assumptions and Questions
+## Assumptions
 
-### Assumptions
-1. Some books are marked **Reference Only** and can only be read inside the library.
+1. Some physical book copies are marked **Reference Only** and can only be read inside the library.
 2. Only firm staff (Partners, Associates, Pupils, and Paralegals) can borrow books or access digital files.
-3. Digital files are not borrowed like physical books, so they only need access levels instead of loan records.
-
-### Questions for @samuelowino
-1. @samuelowino Do attorneys and partners pay fines for late books, or do they only get reminder notifications?
-2. @samuelowino If the firm owns two copies of the same book, should we list them separately or add a "Copies" field to Book?
-3. @samuelowino Should we also keep track of who downloads each digital file?
+3. All library members, including Partners and Associates, pay fines for overdue, damaged, or lost books.
+4. Individual physical copies are tracked in **BookItem** and linked to **Book** so the firm can manage multiple copies of the same title independently.
+5. **Book** includes a **Format** field (`Physical`, `Digital`, `Both`) to distinguish physical titles from downloadable digital editions.
+6. Digital files and digital books are not borrowed like physical copies; member downloads are tracked in the **Download** entity alongside file access levels.
