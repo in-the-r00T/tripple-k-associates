@@ -1,0 +1,353 @@
+
+TRIPLE K ASSOCIATES
+LIBRARY MANAGEMENT SYSTEM – ENTITY RECORDS
+
+Prepared by: Harun Rugut
+
+==================================================
+1. ENTITY: BOOK
+==================================================
+
+Description:
+Stores information about physical books and legal publications available in the firm's library.
+
+Fields:
+- Book_ID
+- Title
+- Author
+- ISBN
+- Category
+- Publication_Year
+- Status
+- Shelf_Location
+
+Example Records:
+
+Record 1:
+Book_ID: BK001
+Title: Principles of Contract Law
+Author: Richard Stone
+ISBN: 978-019-879301-5
+Category: Contract Law
+Publication_Year: 2022
+Status: Available
+Shelf_Location: Shelf A1
+
+Record 2:
+Book_ID: BK002
+Title: Introduction to Criminal Law
+Author: Andrew Ashworth
+ISBN: 978-019880601-2
+Category: Criminal Law
+Publication_Year: 2021
+Status: On Loan
+Shelf_Location: Shelf B2
+
+Record 3:
+Book_ID: BK003
+Title: Constitutional and Administrative Law
+Author: Hilaire Barnett
+ISBN: 978-041407316-0
+Category: Constitutional Law
+Publication_Year: 2023
+Status: Available
+Shelf_Location: Shelf C1
+
+
+==================================================
+2. ENTITY: DIGITAL RESOURCE
+==================================================
+
+Description:
+Stores information about electronic legal materials and digital resources accessible to law firm employees.
+
+Fields:
+- Resource_ID
+- Title
+- Resource_Type
+- Provider
+- Practice_Area
+- Access_Link
+- Access_Status
+
+Example Records:
+
+Record 1:
+Resource_ID: DR001
+Title: Kenya Law Reports
+Resource_Type: Online Legal Database
+Provider: National Council for Law Reporting
+Practice_Area: Kenyan Case Law
+Access_Link: https://new.kenyalaw.org/
+Access_Status: Active
+
+Record 2:
+Resource_ID: DR002
+Title: Harvard Law Review Digital Archive
+Resource_Type: Digital Journal
+Provider: Harvard Law Review Association
+Practice_Area: Legal Research
+Access_Link: https://harvardlawreview.org/
+Access_Status: Active
+
+Record 3:
+Resource_ID: DR003
+Title: International Labour Organization Legal Resources
+Resource_Type: Online Legal Database
+Provider: International Labour Organization
+Practice_Area: Employment Law
+Access_Link: https://www.ilo.org/
+Access_Status: Active
+
+
+==================================================
+3. ENTITY: MEMBER
+==================================================
+
+Description:
+Stores information about people authorized to access and use the firm's library resources.
+
+Fields:
+- Member_ID
+- Full_Name
+- Staff_Role
+- Department
+- Email
+- Membership_Date
+- Membership_Status
+
+Example Records:
+
+Record 1:
+Member_ID: MB001
+Full_Name: James Mwangi
+Staff_Role: Senior Advocate
+Department: Litigation
+Email: james.mwangi@example.com
+Membership_Date: 2025-01-15
+Membership_Status: Active
+
+Record 2:
+Member_ID: MB002
+Full_Name: Sarah Wanjiku
+Staff_Role: Legal Researcher
+Department: Legal Research
+Email: sarah.wanjiku@example.com
+Membership_Date: 2025-03-10
+Membership_Status: Active
+
+Record 3:
+Member_ID: MB003
+Full_Name: Peter Kamau
+Staff_Role: Associate Advocate
+Department: Corporate Law
+Email: peter.kamau@example.com
+Membership_Date: 2025-06-20
+Membership_Status: Active
+
+
+==================================================
+4. ENTITY: LOAN
+==================================================
+
+Description:
+Stores records of books borrowed from the library by authorized members.
+
+Fields:
+- Loan_ID
+- Book_ID
+- Member_ID
+- Date_Borrowed
+- Due_Date
+- Return_Date
+- Loan_Status
+
+Example Records:
+
+Record 1:
+Loan_ID: LN001
+Book_ID: BK002
+Member_ID: MB001
+Date_Borrowed: 2026-11-20
+Due_Date: 2026-12-04
+Return_Date: Not Returned
+Loan_Status: Active
+
+Record 2:
+Loan_ID: LN002
+Book_ID: BK001
+Member_ID: MB002
+Date_Borrowed: 2026-10-01
+Due_Date: 2026-10-15
+Return_Date: 2026-10-12
+Loan_Status: Returned
+
+Record 3:
+Loan_ID: LN003
+Book_ID: BK003
+Member_ID: MB003
+Date_Borrowed: 2026-11-25
+Due_Date: 2026-12-09
+Return_Date: Not Returned
+Loan_Status: Active
+
+
+==================================================
+5. ENTITY: RESERVATION
+==================================================
+
+Description:
+Stores information about books or digital resources that members have requested to reserve.
+
+Fields:
+- Reservation_ID
+- Member_ID
+- Resource_ID
+- Reservation_Date
+- Expiry_Date
+- Reservation_Status
+
+Example Records:
+
+Record 1:
+Reservation_ID: RSV001
+Member_ID: MB001
+Resource_ID: BK001
+Reservation_Date: 2026-11-28
+Expiry_Date: 2026-12-05
+Reservation_Status: Pending
+
+Record 2:
+Reservation_ID: RSV002
+Member_ID: MB002
+Resource_ID: BK002
+Reservation_Date: 2026-11-15
+Expiry_Date: 2026-11-22
+Reservation_Status: Fulfilled
+
+Record 3:
+Reservation_ID: RSV003
+Member_ID: MB003
+Resource_ID: DR001
+Reservation_Date: 2026-11-29
+Expiry_Date: 2026-12-06
+Reservation_Status: Active
+
+
+==================================================
+6. ENTITY: FINE
+==================================================
+
+Description:
+Stores information about penalties charged to members for overdue, damaged or lost library books.
+
+Fields:
+- Fine_ID
+- Loan_ID
+- Member_ID
+- Fine_Reason
+- Amount
+- Date_Issued
+- Payment_Status
+
+Example Records:
+
+Record 1:
+Fine_ID: FN001
+Loan_ID: LN002
+Member_ID: MB002
+Fine_Reason: Late Return
+Amount: KSh 200
+Date_Issued: 2026-10-16
+Payment_Status: Paid
+
+Record 2:
+Fine_ID: FN002
+Loan_ID: LN001
+Member_ID: MB001
+Fine_Reason: Overdue Book
+Amount: KSh 100
+Date_Issued: 2026-12-01
+Payment_Status: Unpaid
+
+Record 3:
+Fine_ID: FN003
+Loan_ID: LN003
+Member_ID: MB003
+Fine_Reason: Damaged Book
+Amount: KSh 500
+Date_Issued: 2026-11-30
+Payment_Status: Unpaid
+
+
+==================================================
+7. ENTITY: LEGAL MATTER
+==================================================
+
+Description:
+Stores information about legal cases and matters handled by the firm that may require library research materials.
+
+Fields:
+- Matter_ID
+- Case_Title
+- Case_Number
+- Practice_Area
+- Responsible_Advocate
+- Court
+- Matter_Status
+
+Example Records:
+
+Record 1:
+Matter_ID: LM001
+Case_Title: Mwangi v Republic
+Case_Number: Criminal Appeal No. 15 of 2025
+Practice_Area: Criminal Law
+Responsible_Advocate: James Mwangi
+Court: High Court of Kenya
+Matter_Status: Ongoing
+
+Record 2:
+Matter_ID: LM002
+Case_Title: Greenfield Developers Ltd v County Government
+Case_Number: Civil Suit No. 42 of 2024
+Practice_Area: Constitutional and Administrative Law
+Responsible_Advocate: Sarah Wanjiku
+Court: High Court of Kenya
+Matter_Status: Pending Judgment
+
+Record 3:
+Matter_ID: LM003
+Case_Title: Sunrise Holdings Ltd v Kamau Enterprises
+Case_Number: Commercial Case No. 08 of 2026
+Practice_Area: Commercial Law
+Responsible_Advocate: Peter Kamau
+Court: Commercial and Tax Division
+Matter_Status: Ongoing
+
+
+==================================================
+8. QUESTIONS AND ASSUMPTIONS
+==================================================
+
+Questions:
+
+1. Should library members be allowed to borrow more than one book at a time?
+2. What is the maximum borrowing period for a physical book?
+3. Should digital resources be accessible to all employees or only authorized members?
+4. What is the daily fine charged for overdue books?
+5. Should members receive automatic reminders before their books become overdue?
+6. Who is responsible for approving new library memberships?
+7. Should the system allow members to reserve books that are currently on loan?
+
+Assumptions:
+
+1. Every library book and digital resource has a unique identification number.
+2. Only registered and active members can borrow physical books.
+3. Each loan is linked to a specific book and a specific member.
+4. Members can reserve both physical books and digital resources.
+5. Fines are charged according to the firm's library borrowing policy.
+6. The library administrator is responsible for maintaining accurate records.
+7. Legal matter information is restricted to authorized employees to protect client confidentiality.
+
+END OF LIBRARY SYSTEM ENTITY RECORDS
