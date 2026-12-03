@@ -1,0 +1,420 @@
+TRIPLE K ASSOCIATES - LIBRARY RECORDS
+Maintained by: Ambuso Dismas
+Last updated:  1 December 2026
+=====================================================
+
+This file describes the seven entities the library tracks,
+the fields each one holds, and sample records for each.
+
+  1. CATEGORY     - subject groups books belong to
+  2. BOOK         - titles held in the library
+  3. MEMBER       - people allowed to borrow
+  4. LIBRARIAN    - staff who issue and receive books
+  5. LOAN         - one book borrowed by one member
+  6. RESERVATION  - a member waiting for a book that is out
+  7. FINE         - a charge for returning a book late
+
+How the entities relate:
+  - Each BOOK belongs to one CATEGORY.
+  - Each LOAN links one MEMBER to one BOOK, and records the
+    LIBRARIAN who issued it.
+  - A RESERVATION links one MEMBER to one BOOK they are
+    waiting for.
+  - A FINE comes from one late LOAN and is owed by that
+    loan's MEMBER.
+
+  CATEGORY 1 --- * BOOK 1 --- * LOAN * --- 1 MEMBER
+                     |           |   \
+                     |           |    * --- 1 LIBRARIAN
+                     |           |
+                     |           1 --- 0..1 FINE
+                     |
+                     1 --- * RESERVATION * --- 1 MEMBER
+
+Library rules used in these records:
+  - Loan period: 14 days.
+  - Late fee: KES 50 per day, counted from the day after Due_On.
+  - A member with an unpaid fine is Suspended until it is paid.
+  - Overdue figures below are as of 1 December 2026.
+
+
+=====================================================
+ENTITY 1: CATEGORY
+=====================================================
+A subject group used to shelve and find books.
+
+Fields:
+  Category_ID      Unique ID, format CT-00
+  Name             Category name
+  Shelf            Where the category is shelved
+
+Records:
+
+  Category_ID: CT-01   Name: Classic Fiction        Shelf: A1
+  Category_ID: CT-02   Name: African Literature     Shelf: A2
+  Category_ID: CT-03   Name: Finance & Probability  Shelf: B1
+  Category_ID: CT-04   Name: Philosophy             Shelf: B2
+  Category_ID: CT-05   Name: Technology             Shelf: C1
+  Category_ID: CT-06   Name: History                Shelf: C2
+
+
+=====================================================
+ENTITY 2: BOOK
+=====================================================
+A title held in the library. One record per title;
+Copies_Total counts the physical copies of it.
+
+Fields:
+  Book_ID          Unique ID, format BK-0000
+  Title            Full title of the book
+  Author           Author (and translator, if any)
+  ISBN             13-digit ISBN of the edition held
+  Category_ID      Its category (links to CATEGORY)
+  Copies_Total     Physical copies owned
+  Copies_Available Copies on the shelf right now
+  Status           Available / All On Loan / Withdrawn
+
+Records:
+
+  Book_ID:          BK-0001
+  Title:            Notes from Underground
+  Author:           Fyodor Dostoevsky (tr. Constance Garnett)
+  ISBN:             978-0486287195
+  Category_ID:      CT-01 (Classic Fiction)
+  Copies_Total:     3
+  Copies_Available: 2
+  Status:           Available
+  -------------------------------------------------
+  Book_ID:          BK-0002
+  Title:            Things Fall Apart
+  Author:           Chinua Achebe
+  ISBN:             978-0385474542
+  Category_ID:      CT-02 (African Literature)
+  Copies_Total:     3
+  Copies_Available: 2
+  Status:           Available
+  -------------------------------------------------
+  Book_ID:          BK-0003
+  Title:            Fooled by Randomness
+  Author:           Nassim Nicholas Taleb
+  ISBN:             978-0812975215
+  Category_ID:      CT-03 (Finance & Probability)
+  Copies_Total:     2
+  Copies_Available: 1
+  Status:           Available
+  -------------------------------------------------
+  Book_ID:          BK-0004
+  Title:            Beyond Good and Evil
+  Author:           Friedrich Nietzsche (tr. Walter Kaufmann)
+  ISBN:             978-0679724650
+  Category_ID:      CT-04 (Philosophy)
+  Copies_Total:     1
+  Copies_Available: 0
+  Status:           All On Loan
+  -------------------------------------------------
+  Book_ID:          BK-0005
+  Title:            To Kill a Mockingbird
+  Author:           Harper Lee
+  ISBN:             978-0060935467
+  Category_ID:      CT-01 (Classic Fiction)
+  Copies_Total:     2
+  Copies_Available: 1
+  Status:           Available
+  -------------------------------------------------
+  Book_ID:          BK-0006
+  Title:            Nineteen Eighty-Four
+  Author:           George Orwell
+  ISBN:             978-0451524935
+  Category_ID:      CT-01 (Classic Fiction)
+  Copies_Total:     2
+  Copies_Available: 1
+  Status:           Available
+  -------------------------------------------------
+  Book_ID:          BK-0007
+  Title:            The Pragmatic Programmer (20th Anniversary Ed.)
+  Author:           David Thomas & Andrew Hunt
+  ISBN:             978-0135957059
+  Category_ID:      CT-05 (Technology)
+  Copies_Total:     1
+  Copies_Available: 1
+  Status:           Available
+  -------------------------------------------------
+  Book_ID:          BK-0008
+  Title:            Sapiens: A Brief History of Humankind
+  Author:           Yuval Noah Harari
+  ISBN:             978-0062316097
+  Category_ID:      CT-06 (History)
+  Copies_Total:     2
+  Copies_Available: 2
+  Status:           Available
+
+
+=====================================================
+ENTITY 3: MEMBER
+=====================================================
+A person allowed to borrow books.
+
+Fields:
+  Member_ID        Unique ID, format MB-0000
+  Full_Name        Member's full name
+  Role             Advocate / Paralegal / Intern / Staff
+  Email            Firm email address
+  Joined_On        Date the membership started
+  Status           Active / Suspended
+
+Records:
+
+  Member_ID:  MB-0001
+  Full_Name:  Ambuso Dismas
+  Role:       Advocate
+  Email:      ambuso@tripplek.example
+  Joined_On:  2026-11-01
+  Status:     Active
+  -------------------------------------------------
+  Member_ID:  MB-0002
+  Full_Name:  Grace Wanjiru
+  Role:       Paralegal
+  Email:      grace@tripplek.example
+  Joined_On:  2026-11-10
+  Status:     Active
+  -------------------------------------------------
+  Member_ID:  MB-0003
+  Full_Name:  Peter Mutua
+  Role:       Intern
+  Email:      peter@tripplek.example
+  Joined_On:  2026-11-20
+  Status:     Active
+  -------------------------------------------------
+  Member_ID:  MB-0004
+  Full_Name:  Aisha Hassan
+  Role:       Advocate
+  Email:      aisha@tripplek.example
+  Joined_On:  2026-10-05
+  Status:     Active
+  -------------------------------------------------
+  Member_ID:  MB-0005
+  Full_Name:  Kevin Kiprop
+  Role:       Staff
+  Email:      kevin@tripplek.example
+  Joined_On:  2026-09-14
+  Status:     Active
+  -------------------------------------------------
+  Member_ID:  MB-0006
+  Full_Name:  Lucy Achieng
+  Role:       Intern
+  Email:      lucy@tripplek.example
+  Joined_On:  2026-10-01
+  Status:     Suspended (unpaid fine FN-0001)
+
+
+=====================================================
+ENTITY 4: LIBRARIAN
+=====================================================
+A staff member who issues books and receives returns.
+
+Fields:
+  Librarian_ID     Unique ID, format LB-00
+  Full_Name        Librarian's full name
+  Position         Head Librarian / Assistant Librarian
+  Shift            Working hours
+
+Records:
+
+  Librarian_ID: LB-01
+  Full_Name:    Shalom Njoroge
+  Position:     Head Librarian
+  Shift:        Mon-Fri, 08:00-17:00
+  -------------------------------------------------
+  Librarian_ID: LB-02
+  Full_Name:    Mary Njeri
+  Position:     Assistant Librarian
+  Shift:        Mon-Sat, 10:00-19:00
+
+
+=====================================================
+ENTITY 5: LOAN
+=====================================================
+One borrowing of one book by one member.
+
+Fields:
+  Loan_ID          Unique ID, format LN-0000
+  Book_ID          The book borrowed (links to BOOK)
+  Member_ID        Who borrowed it (links to MEMBER)
+  Issued_By        Librarian who issued it (links to LIBRARIAN)
+  Issued_On        Date the book went out
+  Due_On           Date it must come back (Issued_On + 14 days)
+  Returned_On      Date it came back, "-" if still out
+  Status           On Loan / Overdue / Returned
+
+Records:
+
+  Loan_ID:      LN-0001
+  Book_ID:      BK-0001  (Notes from Underground)
+  Member_ID:    MB-0002  (Grace Wanjiru)
+  Issued_By:    LB-01
+  Issued_On:    2026-11-24
+  Due_On:       2026-12-08
+  Returned_On:  -
+  Status:       On Loan
+  -------------------------------------------------
+  Loan_ID:      LN-0002
+  Book_ID:      BK-0003  (Fooled by Randomness)
+  Member_ID:    MB-0001  (Ambuso Dismas)
+  Issued_By:    LB-02
+  Issued_On:    2026-11-15
+  Due_On:       2026-11-29
+  Returned_On:  -
+  Status:       Overdue (2 days)
+  -------------------------------------------------
+  Loan_ID:      LN-0003
+  Book_ID:      BK-0004  (Beyond Good and Evil)
+  Member_ID:    MB-0003  (Peter Mutua)
+  Issued_By:    LB-01
+  Issued_On:    2026-11-28
+  Due_On:       2026-12-12
+  Returned_On:  -
+  Status:       On Loan
+  -------------------------------------------------
+  Loan_ID:      LN-0004
+  Book_ID:      BK-0002  (Things Fall Apart)
+  Member_ID:    MB-0002  (Grace Wanjiru)
+  Issued_By:    LB-02
+  Issued_On:    2026-11-03
+  Due_On:       2026-11-17
+  Returned_On:  2026-11-16
+  Status:       Returned
+  -------------------------------------------------
+  Loan_ID:      LN-0005
+  Book_ID:      BK-0002  (Things Fall Apart)
+  Member_ID:    MB-0004  (Aisha Hassan)
+  Issued_By:    LB-01
+  Issued_On:    2026-11-25
+  Due_On:       2026-12-09
+  Returned_On:  -
+  Status:       On Loan
+  -------------------------------------------------
+  Loan_ID:      LN-0006
+  Book_ID:      BK-0005  (To Kill a Mockingbird)
+  Member_ID:    MB-0005  (Kevin Kiprop)
+  Issued_By:    LB-02
+  Issued_On:    2026-11-27
+  Due_On:       2026-12-11
+  Returned_On:  -
+  Status:       On Loan
+  -------------------------------------------------
+  Loan_ID:      LN-0007
+  Book_ID:      BK-0006  (Nineteen Eighty-Four)
+  Member_ID:    MB-0004  (Aisha Hassan)
+  Issued_By:    LB-01
+  Issued_On:    2026-11-10
+  Due_On:       2026-11-24
+  Returned_On:  -
+  Status:       Overdue (7 days)
+  -------------------------------------------------
+  Loan_ID:      LN-0008
+  Book_ID:      BK-0007  (The Pragmatic Programmer)
+  Member_ID:    MB-0006  (Lucy Achieng)
+  Issued_By:    LB-02
+  Issued_On:    2026-10-20
+  Due_On:       2026-11-03
+  Returned_On:  2026-11-13
+  Status:       Returned (10 days late)
+  -------------------------------------------------
+  Loan_ID:      LN-0009
+  Book_ID:      BK-0008  (Sapiens)
+  Member_ID:    MB-0001  (Ambuso Dismas)
+  Issued_By:    LB-01
+  Issued_On:    2026-11-01
+  Due_On:       2026-11-15
+  Returned_On:  2026-11-14
+  Status:       Returned
+
+
+=====================================================
+ENTITY 6: RESERVATION
+=====================================================
+A member's request to borrow a book when a copy frees up.
+
+Fields:
+  Reservation_ID   Unique ID, format RS-0000
+  Book_ID          The book wanted (links to BOOK)
+  Member_ID        Who wants it (links to MEMBER)
+  Placed_On        Date the reservation was made
+  Queue_Position   Place in line for that book
+  Status           Waiting / Fulfilled / Cancelled
+
+Records:
+
+  Reservation_ID: RS-0001
+  Book_ID:        BK-0004  (Beyond Good and Evil)
+  Member_ID:      MB-0001  (Ambuso Dismas)
+  Placed_On:      2026-11-29
+  Queue_Position: 1
+  Status:         Waiting
+  -------------------------------------------------
+  Reservation_ID: RS-0002
+  Book_ID:        BK-0004  (Beyond Good and Evil)
+  Member_ID:      MB-0005  (Kevin Kiprop)
+  Placed_On:      2026-11-30
+  Queue_Position: 2
+  Status:         Waiting
+  -------------------------------------------------
+  Reservation_ID: RS-0003
+  Book_ID:        BK-0008  (Sapiens)
+  Member_ID:      MB-0003  (Peter Mutua)
+  Placed_On:      2026-11-21
+  Queue_Position: -
+  Status:         Cancelled
+
+
+=====================================================
+ENTITY 7: FINE
+=====================================================
+A charge for a late loan, at KES 50 per day late.
+
+Fields:
+  Fine_ID          Unique ID, format FN-0000
+  Loan_ID          The late loan (links to LOAN)
+  Member_ID        Who owes it (links to MEMBER)
+  Days_Late        Days past Due_On
+  Amount_KES       Days_Late x 50
+  Status           Accruing (book still out) / Unpaid / Paid
+
+Records:
+
+  Fine_ID:     FN-0001
+  Loan_ID:     LN-0008  (The Pragmatic Programmer)
+  Member_ID:   MB-0006  (Lucy Achieng)
+  Days_Late:   10
+  Amount_KES:  500
+  Status:      Unpaid
+  -------------------------------------------------
+  Fine_ID:     FN-0002
+  Loan_ID:     LN-0002  (Fooled by Randomness)
+  Member_ID:   MB-0001  (Ambuso Dismas)
+  Days_Late:   2
+  Amount_KES:  100
+  Status:      Accruing
+  -------------------------------------------------
+  Fine_ID:     FN-0003
+  Loan_ID:     LN-0007  (Nineteen Eighty-Four)
+  Member_ID:   MB-0004  (Aisha Hassan)
+  Days_Late:   7
+  Amount_KES:  350
+  Status:      Accruing
+
+
+=====================================================
+SUMMARY (as of 1 December 2026)
+=====================================================
+  Entities:      7
+  Categories:    6
+  Books:         8 titles, 16 copies (10 on shelf, 6 out)
+  Members:       6 (5 active, 1 suspended)
+  Librarians:    2
+  Loans:         9 (4 on loan, 2 overdue, 3 returned)
+  Reservations:  3 (2 waiting, 1 cancelled)
+  Fines:         3 (KES 950 total: 500 unpaid, 450 accruing)
+
+=====================================================
+END OF RECORDS
