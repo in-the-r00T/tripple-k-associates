@@ -1,0 +1,118 @@
+Book Record
+=====================
+Title: My Beloved World
+Author: Sonia Sotomayor
+ISBN: 978-0000000001
+Status: Available
+Copies: 3
+
+Case Record
+=====================
+Title: Marbury v. Madison
+Citation: 5 U.S. (1 Cranch) 137
+Court: Supreme Court of the United States
+Year Decided: 1803
+Subject: Judicial review
+Status: Available
+Copies: 2
+
+Journal Record
+=====================
+Title: Yale Law Journal
+Publisher: Yale Law Journal Company, Inc.
+ISSN: 0044-0094
+Call Number: K3 .Y3
+Status: Available
+Copies: 2
+
+Case Record
+=====================
+Title: Donoghue v Stevenson
+Citation: [1932] AC 562
+Court: House of Lords (United Kingdom)
+Year Decided: 1932
+Subject: Law of negligence, duty of care
+Status: Available
+Copies: 2
+
+Book Record
+=====================
+Title: Just Mercy
+Author: Bryan Stevenson
+ISBN: 978-0000000002
+Status: Checked Out
+Copies: 2
+
+Case Record
+=====================
+Title: Brown v. Board of Education of Topeka
+Citation: 347 U.S. 483
+Court: Supreme Court of the United States
+Year Decided: 1954
+Subject: Racial segregation in public schools
+Status: Available
+Copies: 3
+
+Journal Record
+=====================
+Title: Stanford Law Review
+Publisher: Stanford Law School
+ISSN: 0038-9765
+Call Number: K3 .S7
+Status: Available
+Copies: 2
+
+Case Record
+=====================
+Title: Kesavananda Bharati v. State of Kerala
+Citation: (1973) 4 SCC 225
+Court: Supreme Court of India
+Year Decided: 1973
+Subject: Basic structure doctrine
+Status: On Hold
+Copies: 1
+
+Book Record
+=====================
+Title: Long Walk to Freedom
+Author: Nelson Mandela
+ISBN: 978-0000000003
+Status: Available
+Copies: 2
+
+Case Record
+=====================
+Title: Raila Amolo Odinga & another v IEBC & 2 others
+Citation: Presidential Election Petition No. 1 of 2017
+Court: Supreme Court of Kenya
+Year Decided: 2017
+Subject: Annulment of presidential election
+Status: Available
+Copies: 1
+
+Journal Record
+=====================
+Title: Columbia Law Review
+Publisher: Columbia Law Review Association
+ISSN: 0010-1958
+Call Number: K3 .C6
+Status: Checked Out
+Copies: 1
+
+Book Record
+=====================
+Title: My Own Words
+Author: Ruth Bader Ginsburg
+ISBN: 978-0000000005
+Status: On Hold
+Copies: 2
+
+Case Record
+=====================
+Title: Njoya & 6 others v Attorney General & 3 others
+Citation: [2004] eKLR
+Court: High Court of Kenya
+Year Decided: 2004
+Subject: Constitutional review, sovereignty of the people
+Status: Available
+Copies: 1
