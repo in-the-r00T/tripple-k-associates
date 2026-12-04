@@ -1,0 +1,84 @@
+Entity Name: Tripple K Associates Library
+
+# Kenyan Favourite Books
+
+Book Title: Kill Me Quick
+ISBN-10: 9966460330
+Author: Meja Mwangi
+Category: Fiction
+Publisher: Heinemann and East African Educational Publishers (EAEP)
+Year: 1973
+Edition: 7
+
+Book Title: The River and the Source
+ISBN-10: 9966882057
+Author: Margaret A. Ogola
+Category: Historical Fiction
+Publisher: Focus Publishers
+Year: 1994
+Edition: 8
+
+Book Title: Unbowed: A Memoir
+ISBN-10: 0307275205
+Author: Wangari Maathai
+Category: Biography & Memoir
+Publisher: Vintage
+Year: 2007
+Edition: 15
+
+Book Title: Facing Mount Kenya
+ISBN-10: 0394702107
+Author: Jomo Kenyatta
+Category: Anthropology & Culture
+Publisher: Vintage
+Year: 1962
+Edition:20
+
+Book Title: Betrayal in the City
+ISBN-10: 9966463607
+Author: Francis Imbuga
+Category: Drama & Theatre
+Publisher: East African Educational Publishers (EAEP)
+Year: 1976
+Edition: 4
+
+Book Title: My Life in Crime
+ISBN-10: 9966461922
+Author: John Kiriamiti
+Category: True Crime
+Publisher: Spear Books (EAEP)
+Year: 1984
+Edition: 3
+
+Book Title: Decolonising the Mind
+ISBN-10: 0852555016
+Author: Ngugi wa Thiong'o
+Category: Literary Criticism & Essays
+Publisher: James Currey / Heinemann
+Year: 1986
+Edition: 12
+
+Book Title: Siku Njema
+ISBN-10: 9966497447
+Author: Ken Walibora
+Category: Swahili Literature
+Publisher: Longhorn Kenya
+Year: 1996
+Edition: 3
+
+Book Title: One Day I Will Write About This Place
+ISBN-10: 1555975917
+Author: Binyavanga Wainaina
+Category: Autobiography & Essays
+Publisher: Graywolf Press
+Year: 2011
+Edition: 6
+
+Book Title: The Dragonfly Sea
+ISBN-10: 0451494040
+Author: Yvonne Adhiambo Owuor
+Category: Contemporary Fiction
+Publisher: Knopf
+Year: 2019
+Edition: 5
+
