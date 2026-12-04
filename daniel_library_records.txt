@@ -1,0 +1,150 @@
+
+1. Record ID: LAW001
+   Entity Name: Republic of Kenya
+   Title: The Constitution of Kenya, 2010
+   Author: Government of Kenya
+   Category: Constitutional Law
+   Publication Year: 2010
+   Publisher: National Council for Law Reporting
+   Availability: Available
+   Shelf Location: CL-001
+
+2. Record ID: LAW002
+   Entity Name: Republic of Kenya
+   Title: The Penal Code (Cap. 63)
+   Author: Government of Kenya
+   Category: Criminal Law
+   Publication Year: 1930
+   Publisher: Government Printer
+   Availability: Available
+   Shelf Location: CR-001
+
+3. Record ID: LAW003
+   Entity Name: Republic of Kenya
+   Title: The Civil Procedure Act (Cap. 21)
+   Author: Government of Kenya
+   Category: Civil Procedure
+   Publication Year: 1924
+   Publisher: Government Printer
+   Availability: Available
+   Shelf Location: CP-001
+
+4. Record ID: LAW004
+   Entity Name: Republic of Kenya
+   Title: The Evidence Act (Cap. 80)
+   Author: Government of Kenya
+   Category: Law of Evidence
+   Publication Year: 1963
+   Publisher: Government Printer
+   Availability: Available
+   Shelf Location: EV-001
+
+5. Record ID: LAW005
+   Entity Name: Republic of Kenya
+   Title: The Companies Act, 2015
+   Author: Government of Kenya
+   Category: Corporate Law
+   Publication Year: 2015
+   Publisher: Government Printer
+   Availability: Available
+   Shelf Location: CO-001
+
+6. Record ID: LAW006
+   Entity Name: Republic of Kenya
+   Title: The Employment Act, 2007
+   Author: Government of Kenya
+   Category: Employment Law
+   Publication Year: 2007
+   Publisher: Government Printer
+   Availability: Available
+   Shelf Location: EL-001
+
+7. Record ID: LAW007
+   Entity Name: Republic of Kenya
+   Title: The Land Act, 2012
+   Author: Government of Kenya
+   Category: Land and Property Law
+   Publication Year: 2012
+   Publisher: Government Printer
+   Availability: Available
+   Shelf Location: LL-001
+
+8. Record ID: LAW008
+   Entity Name: Republic of Kenya
+   Title: The Law of Contract Act (Cap. 23)
+   Author: Government of Kenya
+   Category: Contract Law
+   Publication Year: 1961
+   Publisher: Government Printer
+   Availability: Available
+   Shelf Location: CT-001
+
+9. Record ID: LAW009
+   Entity Name: Republic of Kenya
+   Title: The Advocates Act (Cap. 16)
+   Author: Government of Kenya
+   Category: Legal Practice
+   Publication Year: 1989
+   Publisher: Government Printer
+   Availability: Available
+   Shelf Location: LP-001
+
+10. Record ID: LAW010
+    Entity Name: Republic of Kenya
+    Title: The Arbitration Act, 1995
+    Author: Government of Kenya
+    Category: Alternative Dispute Resolution
+    Publication Year: 1995
+    Publisher: Government Printer
+    Availability: Available
+    Shelf Location: AR-001
+
+11. Record ID: LAW011
+    Entity Name: Republic of Kenya
+    Title: The Environmental Management and Co-ordination Act, 1999
+    Author: Government of Kenya
+    Category: Environmental Law
+    Publication Year: 1999
+    Publisher: Government Printer
+    Availability: Available
+    Shelf Location: EN-001
+
+12. Record ID: LAW012
+    Entity Name: Republic of Kenya
+    Title: The Data Protection Act, 2019
+    Author: Government of Kenya
+    Category: Data Protection and Privacy Law
+    Publication Year: 2019
+    Publisher: Government Printer
+    Availability: Available
+    Shelf Location: DP-001
+
+13. Record ID: LAW013
+    Entity Name: East African Community
+    Title: Treaty for the Establishment of the East African Community
+    Author: East African Community
+    Category: Regional and International Law
+    Publication Year: 1999
+    Publisher: East African Community
+    Availability: Available
+    Shelf Location: IL-001
+
+14. Record ID: LAW014
+    Entity Name: Supreme Court of Kenya
+    Title: Supreme Court Decisions and Judgments
+    Author: Supreme Court of Kenya
+    Category: Case Law and Judicial Precedents
+    Publication Year: 2011
+    Publisher: National Council for Law Reporting
+    Availability: Available
+    Shelf Location: CJ-001
+
+15. Record ID: LAW015
+    Entity Name: Kenya Law
+    Title: Kenya Law Reports
+    Author: National Council for Law Reporting
+    Category: Judicial Decisions and Case Law
+    Publication Year: 2010
+    Publisher: National Council for Law Reporting
+    Availability: Available
+    Shelf Location: KR-001
