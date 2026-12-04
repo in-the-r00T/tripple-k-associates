@@ -1,0 +1,111 @@
+  		LAW FIRM LIBRARY RECORDS
+
+
+A. Book Borrower Record table
+----------------------------
+	 Borrow Record
+	==================
+	UniqueId: 7984773984
+	BorrowerId: 3848933983
+	BorrowedBookTitle: Legend Magere
+	BorrowedBookISBN: FGHJ679899
+	BorrowingDate: 02/02/2026
+	ReturningDate: 23/02/2026
+
+	----------------------
+	UniqueId: 987370232
+	BorrowersId: YU7883939
+	BorrowedBookISBN : DHDHD7EW8W8W
+	BorrowedBookTitle:  The Naive King
+	BorrowingDate : 23/12/2022
+	ReturnningDate : 02/01/2023
+
+B. Staff Record table
+---------------------
+	Staff records
+	====================
+	Firstname: Charles 
+	Lastname: Mathau
+	UniqueId: 789039030
+	SocialNo: 753024857
+	DateofEmployment: 23/01/2027
+	DepartmentName: IT
+        EmploymentStatus: PnP
+	------------------------------------
+	Firstname: Mary
+	Lastname: Nduta
+	UniqueId: 7809843733
+	SocialNo: 65934739
+	DateofEmployment: 23/01/2027
+	DepartmentName: HR
+	EmploymentStatus: Internship
+
+C. Book table
+--------------
+Sample Book table
+
+	Book records
+	================
+	Title: The horse vs donkey
+	ISBN: TYUI47FJKDK
+	DateAcquired: 23/12/2009
+	Available: false
+	Genre: Fiction
+	Author: Kali Leges
+ 	-----------------------------
+	Title: The Ever Moving Money
+	ISBN: YFDJBF78E
+	DateAcquired: 23/12/2009
+	Available: true
+	Genre: Finance
+	Author: Kena Kweya
+
+D. Furniture records
+---------------------
+Sample Furniture record
+	Furnitures  record
+	========================
+	Name: chair
+	StaffId: 748HFDJDK
+	DateAcquired: 23/02/2013
+	Material: Plastic
+	State: broken
+	Location: entrance 2
+	BarcodeId: CHIW6892	
+	---------------------------
+	Name: Table
+	StaffId : UHERUHER74883
+	DateAcquired: 24/12/2020
+	Material: Wooden
+	State: Fit
+	Location: HR desk
+	StickerId: TBL484HR
+
+E. Electronics record
+-----------------------
+Sample electronic record
+	Electronics record
+	===========================
+	StaffId : HDHUEHR75032
+	Name: Monitor
+	Brand: Lenovo
+	DateAcquired: 12/03/2020
+	BarcodeId: MN90L
+	State: Brand New
+	Functional: true
+	---------------------------
+	StaffId : UEROI874Y54
+	Name: Laptop
+	Brand: HP
+	DateAcquired: 12/03/2019
+	BarcodeId: LP637DE
+	State: Refurbished
+	Functional: true
+	-------------------------
+	StaffId: HJ8548JD
+	Name: Printer
+	Brand: Lenovo
+	DateAquired: 23/02/2023
+	BarcodeID: RURIRIRUEUU
+	State: New
+	Functional: true
