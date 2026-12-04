@@ -1,0 +1,95 @@
+Resource Record
+---------------
+Record ID: LIB001
+Title: The Constitution of Kenya, 2010
+Resource Type: Legislation
+Jurisdiction: Kenya
+Publication Year: 2010
+Location: Constitutional Law Shelf
+Status: Available
+
+Borrow Record
+-------------
+Record ID: LIB001
+Borrowed By: James
+Due Date: 11/02/2029
+
+Resource Record
+---------------
+Record ID: LIB002
+Title: Kenya Law Reports
+Resource Type: Case Law Report
+Jurisdiction: Kenya
+Publication Year: 2025
+Location: Litigation Department
+Status: Borrowed
+
+Borrow Record
+-------------
+Record ID: LIB002
+Borrowed By: Jorge
+Due Date: 07/12/2029
+
+Resource Record
+---------------
+Record ID: LIB003
+Title: Employment Act, 2007
+Resource Type: Legislation
+Jurisdiction: Kenya
+Publication Year: 2007
+Location: Employment Law Shelf
+Status: Borrowed
+
+Borrow Record
+-------------
+Record ID: LIB003
+Borrowed By: Mary
+Due Date: 15/12/2029
+
+Resource Record
+---------------
+Record ID: LIB004
+Title: Companies Act, 2015
+Resource Type: Legislation
+Jurisdiction: Kenya
+Publication Year: 2015
+Location: Corporate Law Shelf
+Status: Borrowed
+
+Borrow Record
+-------------
+Record ID: LIB004
+Borrowed By: David
+Due Date: 18/12/2029
+
+Resource Record
+---------------
+Record ID: LIB005
+Title: Land Act, 2012
+Resource Type: Legislation
+Jurisdiction: Kenya
+Publication Year: 2012
+Location: Land Law Shelf
+Status: Borrowed
+
+Borrow Record
+-------------
+Record ID: LIB005
+Borrowed By: Grace
+Due Date: 20/12/2029
+
+Resource Record
+---------------
+Record ID: LIB006
+Title: Consumer Protection Act, 2012
+Resource Type: Legislation
+Jurisdiction: Kenya
+Publication Year: 2012
+Location: Commercial Law Shelf
+Status: Borrowed
+
+Borrow Record
+-------------
+Record ID: LIB006
+Borrowed By: Peter
+Due Date: 22/12/2029
